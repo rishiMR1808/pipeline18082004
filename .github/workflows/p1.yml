@@ -31,7 +31,7 @@ jobs:
 
     steps:
       - name: Print your name
-        runs: echo 'Hello'
+        run: echo 'Hello'
       - name: Print Current Directory
         run: echo pwd
       - name: Print Current user
