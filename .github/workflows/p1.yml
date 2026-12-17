@@ -1,23 +1,4 @@
-# name: pipeline
 
-# on:
-#   push:
-#     branches:
-#       - develop_2
-
-# jobs:
-#   testing:
-#     runs-on: ubuntu-latest
-
-#     steps:
-#       - name: Print Hello World
-#         run: echo "Hello World"
-
-#       - name: Current Directory
-#         run: pwd
-
-#       - name : name
-#         run: whoami
 
 name: my pipeline
 on:
