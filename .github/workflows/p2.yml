@@ -11,7 +11,7 @@ jobs:
 
     steps:
       - name: "your name"
-        run: echo'raj kumar'
+        run: echo 'raj kumar'
 
       - name: "The Current Directory"
         run: pwd
