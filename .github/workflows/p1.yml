@@ -1,19 +1,20 @@
 name: pipeline
+
 on:
   push:
     branches:
-      -develop_2
+      - develop_2
 
 jobs:
   testing:
     runs-on: ubuntu-latest
 
     steps:
-      -name: print Hello World
-       run: echo'Hello world'
+      - name: Print Hello World
+        run: echo "Hello World"
 
-      -name: current directory 
-       run: pwd
+      - name: Current Directory
+        run: pwd
 
-       -
-
+      - name : name
+        run: whoami
