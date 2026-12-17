@@ -22,8 +22,8 @@ jobs:
 
     steps:
       - name : echo 'your second kumar'
-        run: 'second name'
+        run: echo 'second name'
 
-      - name : 'Current user'
+      - name : echo 'Current user'
         run: 'whoami'
       
