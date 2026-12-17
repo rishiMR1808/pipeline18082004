@@ -1,0 +1,29 @@
+name: my second pipeline
+
+on: 
+  push:
+    branches:
+      develop_2
+
+jobs:
+  pipeline1:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: "your name"
+        run: echo'raj kumar'
+
+      - name: "The Current Directory"
+        run: pwd
+
+  pipeline2:
+    needs: pipeline1
+    runs-on : ubuntu-latest
+
+    steps:
+      - name : 'your second kumar'
+        run: 'second name'
+
+      - name : 'Current user'
+        run: 'whoami'
+      
