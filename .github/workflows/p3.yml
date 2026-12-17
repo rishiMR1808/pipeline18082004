@@ -6,7 +6,7 @@ on:
       develop_2
 
 jobs:
-  pipeline1:
+  pipelines1:
     runs-on: ubuntu-latest
   
   steps:
@@ -17,7 +17,7 @@ jobs:
       run: echo 'My second name'
 
   pipeline2:
-    needs: pipeline1
+    needs: pipelines1
     runs-on: ubuntu-latest
 
   steps:
