@@ -21,7 +21,7 @@ jobs:
     runs-on: ubuntu-latest
 
   steps:
-    - name: echo 'Current Directory'
+    - name: echo 'Current Directorys'
       run: pwd
 
     - name: echo 'your Current date'
