@@ -1,0 +1,37 @@
+# Requirement	Value
+# Workflow name	DevOps Practice
+# Trigger	Push
+# Branch	develop
+# Runner	ubuntu-latest
+# Job 1	build
+# Job 2	testing
+# Job 3	deploy
+# Condition	Testing runs after build, deploy runs after testing
+
+name: DevOps Practice
+on:
+  push:
+    branch: develop_2
+
+jobs:
+  pipelines1:
+    runs-on: ubuntu-latest
+  steps:
+    - name: echo'build'
+      run: pwd
+
+  pipeline2:
+    needs: pipelines1
+    runs-on: ubuntu-latest
+
+  steps:
+    - name: echo 'deploy'
+      run: mkdir Practice
+    
+  pipeline3:
+    needs: pipeline2
+    runs-on: ubuntu-latest
+
+  steps:
+    - name: echo 'test'
+      run: mkdir Practice2
